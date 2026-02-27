@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FA"
+    tools:ignore="HardcodedText,ContentDescription,Autofill">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <FrameLayout
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="20dp">
+
+            <ImageView
+                android:id="@+id/imgPerfil"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/mi_foto_perfil"
+                android:scaleType="centerCrop"
+                android:padding="8dp"/>
+
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                app:fabSize="mini"
+                app:srcCompat="@android:drawable/ic_menu_camera"
+                app:backgroundTint="#673AB7"
+                app:tint="#FFFFFF"/>
+        </FrameLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nombre" android:textColor="#673AB7" android:textStyle="bold"/>
+                <EditText android:id="@+id/etNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Escribe tu nombre" android:inputType="textPersonName"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Apellidos" android:textColor="#673AB7" android:textStyle="bold" android:layout_marginTop="15dp"/>
+                <EditText android:id="@+id/etApellido" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Escribe tus apellidos" android:inputType="textPersonName"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Edad" android:textColor="#673AB7" android:textStyle="bold" android:layout_marginTop="15dp"/>
+                <EditText android:id="@+id/etEdad" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Ej: 20 años" android:inputType="number"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dirección Particular" android:textColor="#673AB7" android:textStyle="bold" android:layout_marginTop="15dp"/>
+                <EditText android:id="@+id/etDireccion" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Calle, número, colonia..." android:inputType="textPostalAddress"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegresar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="30dp"
+            android:text="REGRESAR AL INICIO"
+            android:backgroundTint="#673AB7"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="28dp"/>
+
+    </LinearLayout>
+</ScrollView>

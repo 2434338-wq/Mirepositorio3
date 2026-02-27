@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FinalPractica</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="hint_nombre">Escribe tu nombre</string>
+    <string name="label_apellidos">Apellidos</string>
+    <string name="hint_apellidos">Escribe tus apellidos</string>
+    <string name="label_edad">Edad</string>
+    <string name="hint_edad">Ej: 20 años</string>
+    <string name="label_direccion">Dirección Particular</string>
+    <string name="hint_direccion">Calle, número, colonia...</string>
+    <string name="btn_regresar">← REGRESAR AL INICIO</string>
+    <string name="desc_perfil">Imagen de perfil</string>
+    <string name="desc_camara">Tomar foto</string>
+</resources>
